@@ -2,8 +2,8 @@
 
 Nix packaging for [`afomera/fullbleed`](https://github.com/afomera/fullbleed),
 the FullBleed Markdown editor and viewer (Linux beta). This pin follows
-`v0.5.0-beta.1` as requested. This is an unofficial packaging repository and is
-not affiliated with upstream.
+`v0.5.0-beta.3`. This is an unofficial packaging repository and is not
+affiliated with upstream.
 
 ## How the derivation works
 
@@ -84,7 +84,7 @@ MCP setup and configuration details are in
 
 ```sh
 ./update.sh                       # latest non-draft release (includes prereleases)
-TAG=v0.5.0-beta.1 ./update.sh     # resolve a specific tag
+TAG=v0.5.0-beta.3 ./update.sh     # resolve a specific tag
 ./update.sh --build               # update and build
 ```
 
