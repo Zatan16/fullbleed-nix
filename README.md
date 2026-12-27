@@ -50,7 +50,7 @@ Run `fullbleed` to start the GUI. Files can be opened with
 ```nix
 {
   inputs.fullbleed = {
-    url = "path:/path/to/fullbleed-nix";
+    url = "github:Zatan16/fullbleed-nix";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
