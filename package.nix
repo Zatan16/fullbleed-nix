@@ -26,11 +26,11 @@
 }:
 
 let
-  version = "0.5.0-beta.4";
+  version = "0.5.0-beta.5";
   tag = "v${version}";
   # Commit the annotated release tag points at. Release assets are addressed
   # by tag, so the URL below uses `tag` rather than `rev`.
-  rev = "cec2005ec678bbbb1199399f88cab9d7e6ad158d";
+  rev = "cd8b746920f922c53a15d42cc35e86feb2eb3902";
 
   asset = "FullBleed-${version}-linux-x86_64.tar.gz";
 
@@ -39,7 +39,7 @@ let
     url = "https://github.com/afomera/fullbleed/releases/download/${tag}/${asset}";
     # SRI of the release archive itself: fetchurl hashes the tarball, not its
     # extracted contents.
-    hash = "sha256-W+7oPxQb+cZtXK/FZllUs2sCzPDnLnQWizNC3+c4SsQ=";
+    hash = "sha256-uqfCb2JhSi/BEJq17RnURnIVClxTATWXG3nFwcOt+wc=";
   };
 
   runtimeLibs = [

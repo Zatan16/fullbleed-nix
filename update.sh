@@ -3,7 +3,7 @@
 #
 #   ./update.sh           # rewrite version, rev and source hash
 #   ./update.sh --build   # ...and build the result
-#   TAG=v0.5.0-beta.4 ./update.sh  # resolve a specific release tag
+#   TAG=v0.5.0-beta.5 ./update.sh  # resolve a specific release tag
 #
 # Needs: curl, git, jq, nix.
 set -euo pipefail
